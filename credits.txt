@@ -1,0 +1,18 @@
+PHOTO CREDITS — «چرا کیبورد الفبایی نیست؟»
+All photos from Wikimedia Commons (free licenses). Character poses: user-provided assets (not redrawn).
+
+in-video key | file | author | license | source
+kbphoto (B1 hook, cover) | File:QWERTY keyboard.jpg | MichaelMaggs | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg
+kbphoto2 (B4b, cover) | File:QWERTY Keyboard .jpg | Navaneeth Krishnan S | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:QWERTY_Keyboard_.jpg
+sholes (B3) | File:Christopher Latham Sholes colorized.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Christopher_Latham_Sholes_colorized.jpg
+tw1 (B3) | File:Remington No. 1 typewriter, made by Remington & Sons, Ilion, NY, 1873-1878 (Sholes & Glidden model) — Wisconsin Historical Museum | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Remington_No._1_typewriter,_made_by_Remington_%26_Songs,_Ilion,_NY,_1873-1878,_the_first_Sholes_%26_Glidden_model_typewriter_made_by_Remington_-_Wisconsin_Historical_Museum_-_DSC02806.JPG
+tw2 (B3) | File:Sholes and Glidden typewriter prototype, c. 1870, replica built in 1938 — Wisconsin Historical Museum | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Sholes_and_Glidden_typewriter_prototype,_c._1870,_replica_built_in_1938_-_Wisconsin_Historical_Museum_-_DSC02804.JPG
+telop (B7) | File:Telegraph operators in Tokyo Central Telegraph Office.jpg | NTT Public Corporation | Public domain | https://commons.wikimedia.org/wiki/File:Telegraph_operators_in_Tokyo_Central_Telegraph_Office.jpg
+ad1 (B8) | File:Remington Standard Typewriter 1890.png | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Remington_Standard_Typewriter_1890.png
+adtypist (B8) | File:Remington-1900-precio-$125-oro.jpg | Caras y caretas | Public domain | https://commons.wikimedia.org/wiki/File:Remington-1900-precio-$125-oro.jpg
+remphoto (B8) | File:WeirdTalesv36n1pg006 Remington Deluxe Noiseless Portable Typewriter.png | Weird Tales, Inc. / derivative: AdamBMorgan | Public domain | https://commons.wikimedia.org/wiki/File:WeirdTalesv36n1pg006_Remington_Deluxe_Noiseless_Portable_Typewriter.png
+(not used in final cut — downloaded but rejected) | typebars closeup (Thad Zajdowicz, CC BY 2.0) | typist Iris Joyce 1942 (Ministry of Information, PD) | technical illustrations (PD) | Remington ad other variants (PD) | keyboard photos (CC BY-SA)
+
+Fonts: Vazirmatn (SIL OFL). Engine: sticker-collage template (zal_simorgh_style_reference).
+Narration: user-supplied Google AI Studio audio, unmodified. Music: user-supplied music.mp3, ducked under narration.
+Sources for on-screen claims: legend of the QWERTY design attributed to jammed typebars (popular story, presented as a claim); telegraph-operator hypothesis by Koichi and Motoko Yasuoka (2011).
